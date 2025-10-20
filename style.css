@@ -1,0 +1,86 @@
+body{
+    margin: 0;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #333;
+    color: #fff;
+}
+
+
+
+header .logo h1{ 
+    
+    font-weight: bold;
+    
+
+}
+
+h1{
+    font-weight: bold;
+}
+
+header nav ul{
+    list-style: none;
+}
+
+
+header nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.hero{
+    padding: 50px;
+    text-align: center;
+    background-color:rgba(255, 192, 203, 0.192);
+}
+
+.hero h1{
+    font-size: 50px;
+
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero button{
+    padding: 10px 25px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+footer{
+
+    text-align: center;
+
+}
+
+footer .links a{
+    /* color: #fff; */
+    margin: 0 20px;
+    text-decoration: none;
+
+}
+
+
+@media  (max-width:768px) {
+    
+    header{
+           flex-direction: column;
+           gap: 10px;
+    }
+    .hero h1{
+        font-size: 32px;
+    }
+
+      nav {
+        display: none;
+    }
+}
